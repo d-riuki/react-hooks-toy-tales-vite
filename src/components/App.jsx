@@ -11,6 +11,11 @@ function App() {
     setShowForm((showForm) => !showForm);
   }
 
+  // Add the new toy to the existing collection
+function handleAddToy(newToy) {
+  setToys((currentToys) => [...currentToys, newToy]);
+}
+
   return (
     <>
       <Header />
